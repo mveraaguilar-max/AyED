@@ -1,15 +1,2 @@
-Ejercicio 5
-#include <iostream>
-using namespace std;
-int main()
-{
- int ang1 ;
- cout << "ingrese primer angulo" << endl;
- cin >> ang1;
- int ang2 ;
- cout << "ingrese segundo angulo" << endl;
- cin >> ang2 ;
- int ang3 = 180-(ang1 + ang2) ;
- cout << "angulo 3= " <<ang3<< endl;
- return 0;
-}
+MATIAS VERA 
+COMISION: K1041
